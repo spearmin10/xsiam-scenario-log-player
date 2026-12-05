@@ -1205,700 +1205,1300 @@
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "aparsons",
+                "given_name": "adam",
+                "family_name": "parsons"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.102": {
             "host": "SLP-0102",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "obailey",
+                "given_name": "oliver",
+                "family_name": "bailey"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.103": {
             "host": "SLP-0103",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "anorris",
+                "given_name": "alan",
+                "family_name": "norris"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.104": {
             "host": "SLP-0104",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "jwilkins",
+                "given_name": "jordan",
+                "family_name": "wilkins"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.105": {
             "host": "SLP-0105",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "ccole",
+                "given_name": "curtis",
+                "family_name": "cole"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.106": {
             "host": "SLP-0106",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "lwelch",
+                "given_name": "leon",
+                "family_name": "welch"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.107": {
             "host": "SLP-0107",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "pburns",
+                "given_name": "phil",
+                "family_name": "burns"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.108": {
             "host": "SLP-0108",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "phill",
+                "given_name": "patrick",
+                "family_name": "hill"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.109": {
             "host": "SLP-0109",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "cweber",
+                "given_name": "charles",
+                "family_name": "weber"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.110": {
             "host": "SLP-0110",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "aowens",
+                "given_name": "albert",
+                "family_name": "owens"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.111": {
             "host": "SLP-0111",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "jnoble",
+                "given_name": "jon",
+                "family_name": "noble"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.112": {
             "host": "SLP-0112",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "jlogan",
+                "given_name": "joel",
+                "family_name": "logan"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.113": {
             "host": "SLP-0113",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "sgriffin",
+                "given_name": "steve",
+                "family_name": "griffin"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.114": {
             "host": "SLP-0114",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "gchandler",
+                "given_name": "greg",
+                "family_name": "chandler"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.115": {
             "host": "SLP-0115",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "afoley",
+                "given_name": "andrew",
+                "family_name": "foley"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.116": {
             "host": "SLP-0116",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "thoward",
+                "given_name": "travis",
+                "family_name": "howard"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.117": {
             "host": "SLP-0117",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "slewis",
+                "given_name": "sam",
+                "family_name": "lewis"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.118": {
             "host": "SLP-0118",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "lwilson",
+                "given_name": "leon",
+                "family_name": "wilson"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.119": {
             "host": "SLP-0119",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "dtaylor",
+                "given_name": "dale",
+                "family_name": "taylor"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.120": {
             "host": "SLP-0120",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "rnash",
+                "given_name": "ray",
+                "family_name": "nash"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.121": {
             "host": "SLP-0121",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "bshelton",
+                "given_name": "bobby",
+                "family_name": "shelton"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.122": {
             "host": "SLP-0122",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "jcarter",
+                "given_name": "jon",
+                "family_name": "carter"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.123": {
             "host": "SLP-0123",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "nwiley",
+                "given_name": "nathan",
+                "family_name": "wiley"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.124": {
             "host": "SLP-0124",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "astevens",
+                "given_name": "adam",
+                "family_name": "stevens"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.125": {
             "host": "SLP-0125",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "tturner",
+                "given_name": "troy",
+                "family_name": "turner"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.126": {
             "host": "SLP-0126",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "nsutton",
+                "given_name": "noah",
+                "family_name": "sutton"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.127": {
             "host": "SLP-0127",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "jharper",
+                "given_name": "josh",
+                "family_name": "harper"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.128": {
             "host": "SLP-0128",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "bblair",
+                "given_name": "barry",
+                "family_name": "blair"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.129": {
             "host": "SLP-0129",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "hsims",
+                "given_name": "henry",
+                "family_name": "sims"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.130": {
             "host": "SLP-0130",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "jboyd",
+                "given_name": "jesse",
+                "family_name": "boyd"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.131": {
             "host": "SLP-0131",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "ddaniels",
+                "given_name": "dan",
+                "family_name": "daniels"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.132": {
             "host": "SLP-0132",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "bthomas",
+                "given_name": "brian",
+                "family_name": "thomas"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.133": {
             "host": "SLP-0133",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "wmorris",
+                "given_name": "wayne",
+                "family_name": "morris"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.134": {
             "host": "SLP-0134",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "jhopkins",
+                "given_name": "jon",
+                "family_name": "hopkins"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.135": {
             "host": "SLP-0135",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "trice",
+                "given_name": "travis",
+                "family_name": "rice"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.136": {
             "host": "SLP-0136",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "dhammond",
+                "given_name": "don",
+                "family_name": "hammond"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.137": {
             "host": "SLP-0137",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "rryan",
+                "given_name": "robert",
+                "family_name": "ryan"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.138": {
             "host": "SLP-0138",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "cwalker",
+                "given_name": "chad",
+                "family_name": "walker"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.139": {
             "host": "SLP-0139",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "jford",
+                "given_name": "justin",
+                "family_name": "ford"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.140": {
             "host": "SLP-0140",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "bwillis",
+                "given_name": "brad",
+                "family_name": "willis"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.141": {
             "host": "SLP-0141",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "sdunn",
+                "given_name": "steve",
+                "family_name": "dunn"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.142": {
             "host": "SLP-0142",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "dlong",
+                "given_name": "don",
+                "family_name": "long"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.143": {
             "host": "SLP-0143",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "jgarrett",
+                "given_name": "jesse",
+                "family_name": "garrett"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.144": {
             "host": "SLP-0144",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "oarcher",
+                "given_name": "oliver",
+                "family_name": "archer"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.145": {
             "host": "SLP-0145",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "tacosta",
+                "given_name": "todd",
+                "family_name": "acosta"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.146": {
             "host": "SLP-0146",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "rhubbard",
+                "given_name": "ray",
+                "family_name": "hubbard"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.147": {
             "host": "SLP-0147",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "glane",
+                "given_name": "george",
+                "family_name": "lane"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.148": {
             "host": "SLP-0148",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "ecamp",
+                "given_name": "evan",
+                "family_name": "camp"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.149": {
             "host": "SLP-0149",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "atate",
+                "given_name": "alex",
+                "family_name": "tate"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.150": {
             "host": "SLP-0150",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "otyler",
+                "given_name": "oliver",
+                "family_name": "tyler"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.151": {
             "host": "SLP-0151",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "lelliott",
+                "given_name": "lance",
+                "family_name": "elliott"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.152": {
             "host": "SLP-0152",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "rellis",
+                "given_name": "russell",
+                "family_name": "ellis"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.153": {
             "host": "SLP-0153",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "josborne",
+                "given_name": "joel",
+                "family_name": "osborne"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.154": {
             "host": "SLP-0154",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "gharvey",
+                "given_name": "gary",
+                "family_name": "harvey"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.155": {
             "host": "SLP-0155",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "dpratt",
+                "given_name": "dustin",
+                "family_name": "pratt"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.156": {
             "host": "SLP-0156",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "rtorres",
+                "given_name": "roy",
+                "family_name": "torres"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.157": {
             "host": "SLP-0157",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "jalbright",
+                "given_name": "juan",
+                "family_name": "albright"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.158": {
             "host": "SLP-0158",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "achambers",
+                "given_name": "alex",
+                "family_name": "chambers"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.159": {
             "host": "SLP-0159",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "cgordon",
+                "given_name": "colin",
+                "family_name": "gordon"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.160": {
             "host": "SLP-0160",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "vsalazar",
+                "given_name": "vince",
+                "family_name": "salazar"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.161": {
             "host": "SLP-0161",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "eeaton",
+                "given_name": "evan",
+                "family_name": "eaton"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.162": {
             "host": "SLP-0162",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "eharris",
+                "given_name": "eric",
+                "family_name": "harris"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.163": {
             "host": "SLP-0163",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "jpierce",
+                "given_name": "jacob",
+                "family_name": "pierce"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.164": {
             "host": "SLP-0164",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "fknight",
+                "given_name": "fred",
+                "family_name": "knight"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.165": {
             "host": "SLP-0165",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "wcarson",
+                "given_name": "will",
+                "family_name": "carson"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.166": {
             "host": "SLP-0166",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "phudson",
+                "given_name": "phil",
+                "family_name": "hudson"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.167": {
             "host": "SLP-0167",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "thardy",
+                "given_name": "tony",
+                "family_name": "hardy"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.168": {
             "host": "SLP-0168",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "cabbott",
+                "given_name": "charles",
+                "family_name": "abbott"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.169": {
             "host": "SLP-0169",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "ahall",
+                "given_name": "alex",
+                "family_name": "hall"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.170": {
             "host": "SLP-0170",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "tbrennan",
+                "given_name": "tony",
+                "family_name": "brennan"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.171": {
             "host": "SLP-0171",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "swalton",
+                "given_name": "simon",
+                "family_name": "walton"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.172": {
             "host": "SLP-0172",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "ocook",
+                "given_name": "oliver",
+                "family_name": "cook"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.173": {
             "host": "SLP-0173",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "jmitchell",
+                "given_name": "juan",
+                "family_name": "mitchell"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.174": {
             "host": "SLP-0174",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "bwoods",
+                "given_name": "brad",
+                "family_name": "woods"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.175": {
             "host": "SLP-0175",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "wharmon",
+                "given_name": "wayne",
+                "family_name": "harmon"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.176": {
             "host": "SLP-0176",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "troberts",
+                "given_name": "terry",
+                "family_name": "roberts"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.177": {
             "host": "SLP-0177",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "greed",
+                "given_name": "greg",
+                "family_name": "reed"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.178": {
             "host": "SLP-0178",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "bhorton",
+                "given_name": "bobby",
+                "family_name": "horton"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.179": {
             "host": "SLP-0179",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "aleonard",
+                "given_name": "andrew",
+                "family_name": "leonard"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.180": {
             "host": "SLP-0180",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "rlucas",
+                "given_name": "roy",
+                "family_name": "lucas"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.181": {
             "host": "SLP-0181",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "rgaines",
+                "given_name": "robert",
+                "family_name": "gaines"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.182": {
             "host": "SLP-0182",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "adixon",
+                "given_name": "alex",
+                "family_name": "dixon"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.183": {
             "host": "SLP-0183",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "rday",
+                "given_name": "ryan",
+                "family_name": "day"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.184": {
             "host": "SLP-0184",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "nward",
+                "given_name": "nick",
+                "family_name": "ward"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.185": {
             "host": "SLP-0185",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "tarnold",
+                "given_name": "troy",
+                "family_name": "arnold"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.186": {
             "host": "SLP-0186",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "kterry",
+                "given_name": "keith",
+                "family_name": "terry"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.187": {
             "host": "SLP-0187",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "lschultz",
+                "given_name": "luke",
+                "family_name": "schultz"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.188": {
             "host": "SLP-0188",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "wnewman",
+                "given_name": "will",
+                "family_name": "newman"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.189": {
             "host": "SLP-0189",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "driley",
+                "given_name": "doug",
+                "family_name": "riley"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.190": {
             "host": "SLP-0190",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "james",
+                "given_name": "jeff",
+                "family_name": "ames"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.191": {
             "host": "SLP-0191",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "pkeller",
+                "given_name": "patrick",
+                "family_name": "keller"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.192": {
             "host": "SLP-0192",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "taguilar",
+                "given_name": "terry",
+                "family_name": "aguilar"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.193": {
             "host": "SLP-0193",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "jgraves",
+                "given_name": "jon",
+                "family_name": "graves"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.194": {
             "host": "SLP-0194",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "jconway",
+                "given_name": "john",
+                "family_name": "conway"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.195": {
             "host": "SLP-0195",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "lsimpson",
+                "given_name": "larry",
+                "family_name": "simpson"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.196": {
             "host": "SLP-0196",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "jprice",
+                "given_name": "jon",
+                "family_name": "price"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.197": {
             "host": "SLP-0197",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "chunter",
+                "given_name": "chad",
+                "family_name": "hunter"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.198": {
             "host": "SLP-0198",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "rvaughn",
+                "given_name": "rick",
+                "family_name": "vaughn"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.199": {
             "host": "SLP-0199",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "kscott",
+                "given_name": "keith",
+                "family_name": "scott"
+            },
+            "user_id_mapping": false
         },
         "172.16.77.200": {
             "host": "SLP-0200",
             "domain": {
                 "internal": "corp.cortex.lan",
                 "external": "cortex.lan"
-            }
+            },
+            "user": {
+                "name": "lcrawford",
+                "given_name": "louis",
+                "family_name": "crawford"
+            },
+            "user_id_mapping": false
         }
     }
 }
