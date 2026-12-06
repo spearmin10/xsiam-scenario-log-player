@@ -307,6 +307,18 @@ configuration:
   - zscaler-nssweb
   additionalinfo: Proxy products in the external network
 - supportedModules: []
+  section: Default Scenario
+  advanced: true
+  display: Endpoint Products
+  name: default_scenario_endpoint_products
+  defaultvalue: mde
+  type: 16
+  required: false
+  options:
+  - mde
+  additionalinfo: Endpoint products. mde - Microsoft Defender for Endpoint (the EDR events and the alerts).
+    If not set, no MDE events and alerts are generated.
+- supportedModules: []
   section: Custom Scenario
   advanced: true
   display: Enable
@@ -390,6 +402,7 @@ configuration:
   additionalinfo: blank - endless if jobs exist in the scenario.
 - supportedModules: []
   section: Scenario
+  advanced: true
   display: Time Zone (UTC Offset)
   name: scenario_utc_offset
   defaultvalue: "+09:00"
@@ -398,6 +411,7 @@ configuration:
   additionalinfo: The local time of the organization for the business hours. (e.g. +09:00, -05:00)
 - supportedModules: []
   section: Scenario
+  advanced: true
   display: Business Hours
   name: scenario_business_hours
   defaultvalue: 09:00-18:00
@@ -408,6 +422,7 @@ configuration:
     (the activities do not depend on the time, and Business Days and Holidays are ignored).
 - supportedModules: []
   section: Scenario
+  advanced: true
   display: Business Days
   name: scenario_business_days
   defaultvalue: Mon,Tue,Wed,Thu,Fri
@@ -423,6 +438,7 @@ configuration:
   - Sun
 - supportedModules: []
   section: Scenario
+  advanced: true
   display: Holidays
   name: scenario_holidays
   defaultvalue: Japan
@@ -442,6 +458,7 @@ configuration:
   additionalinfo: The holidays of the organization in YYYY-MM-DD (comma or newline separated).
 - supportedModules: []
   section: Scenario
+  advanced: true
   display: Workload
   name: scenario_workload
   defaultvalue: "1.0"
@@ -2083,6 +2100,8 @@ script:
                 argToList(params.get('default_scenario_external_tap_products'))
             self.__default_scenario_external_proxy_products = \
                 argToList(params.get('default_scenario_external_proxy_products'))
+            self.__default_scenario_endpoint_products = \
+                argToList(params.get('default_scenario_endpoint_products'))
 
             ''' SECTION: Custom Scenario '''
             self.__custom_scenario_enable = argToBoolean(params.get('custom_scenario_enable', 'false'))
@@ -2383,6 +2402,12 @@ script:
             self,
         ) -> list[str]:
             return self.__default_scenario_external_proxy_products
+
+        @property
+        def default_scenario_endpoint_products(
+            self,
+        ) -> list[str]:
+            return self.__default_scenario_endpoint_products
 
         @property
         def custom_scenario_enable(
@@ -7896,6 +7921,7 @@ script:
             self.__internal_web: list[ServiceEntity] = []
             self.__internal_dns: list[DnsServiceEntity] = []
             self.__internal_dhcp: list[ServiceEntity] = []
+            self.__internal_endpoint_products: set[str] = set()
 
             self.__external_tap: list[ServiceEntity] = []
             self.__external_proxy: list[ProxyServiceEntity] = []
@@ -7973,6 +7999,11 @@ script:
 
             self.__internal_gw_dst_ip = demisto.get(services, 'internal.gw.dst_ip')
 
+            # The endpoint products (e.g. mde: the EDR events and the alerts of Microsoft Defender for Endpoint)
+            for service in to_list(demisto.get(services, 'internal.endpoint')):
+                if product := (service.get('product') if isinstance(service, dict) else service):
+                    self.__internal_endpoint_products.add(str(product).lower())
+
         @property
         def internal_gw_dst_ip(
             self,
@@ -8008,6 +8039,12 @@ script:
             self,
         ) -> list[ServiceEntity]:
             return self.__internal_dhcp
+
+        @property
+        def internal_endpoint_products(
+            self,
+        ) -> set[str]:
+            return self.__internal_endpoint_products
 
         @property
         def external_tap(
@@ -8085,7 +8122,7 @@ script:
 
             services = scenario.get('services') or {}
             for location in ['internal', 'external']:
-                for service_type in ['tap', 'proxy', 'web', 'dns', 'dhcp']:
+                for service_type in ['tap', 'proxy', 'web', 'dns', 'dhcp', 'endpoint']:
                     dst = to_list(demisto.get(self.__services, f'{location}.{service_type}'))
                     src = to_list(demisto.get(services, f'{location}.{service_type}'))
                     dst.extend(src)
@@ -18043,6 +18080,9 @@ script:
             scenario.set_internal_tap(
                 settings.default_scenario_internal_tap_products
             )
+            scenario.set_internal_endpoint(
+                settings.default_scenario_endpoint_products
+            )
             scenario.set_external_tap(
                 settings.default_scenario_external_tap_products
             )
@@ -18069,6 +18109,7 @@ script:
             """
             self.__variables: dict[str, Any] = json.loads(self.VARIABLES)
             self.__internal_tap: list[dict[str, Any]] | None = None
+            self.__internal_endpoint: list[dict[str, Any]] | None = None
             self.__internal_proxy_squid: dict[str, Any] | None = None
             self.__internal_web_apache: dict[str, Any] | None = None
             self.__internal_dns_bind: dict[str, Any] | None = None
@@ -18135,6 +18176,21 @@ script:
                     self.__internal_tap.append(service)
                 else:
                     raise DemistoException(f'Invalid tap product - {name}')
+
+        def set_internal_endpoint(
+            self,
+            names: list[str],
+        ) -> None:
+            """ Set the endpoint products.
+
+            :param names: List of product names.
+            """
+            self.__internal_endpoint = []
+            for name in names:
+                if name in ('mde',):
+                    self.__internal_endpoint.append({'product': name})
+                else:
+                    raise DemistoException(f'Invalid endpoint product - {name}')
 
         def set_internal_proxy_squid(
             self,
@@ -18269,6 +18325,7 @@ script:
                             'dst_ip': '123.44.5.6'
                         },
                         tap=self.__internal_tap,
+                        endpoint=self.__internal_endpoint,
                         proxy=self.__internal_proxy_squid,
                         web=self.__internal_web_apache,
                         dns=self.__internal_dns_bind,
@@ -19087,7 +19144,10 @@ script:
                                 )
 
                         case 'msft-defender':
-                            if props := await self.__props_generator.generate(template.template):
+                            if 'mde' not in self.__services.internal_endpoint_products:
+                                # MDE is not deployed: no EDR events and alerts
+                                pass
+                            elif props := await self.__props_generator.generate(template.template):
                                 await self.__generate_and_send_log(
                                     [MsftDefenderLogGenerator(self.__settings, 'msft-defender')],
                                     props
